@@ -1,0 +1,58 @@
+<view class="metronome">
+  <!-- 节奏型标题 -->
+  <view class="section-header">
+    <text class="section-title">节奏型</text>
+    <view class="beat-controls" wx:if="{{!playing}}">
+      <view class="beat-btn" bindtap="onRemoveBeat">−</view>
+      <text class="beat-count">{{rhythm.length}}</text>
+      <view class="beat-btn" bindtap="onAddBeat">+</view>
+    </view>
+  </view>
+
+  <!-- 格子区域 -->
+  <view class="beats-row">
+    <view
+      wx:for="{{rhythm}}"
+      wx:key="index"
+      class="beat-dot {{item ? 'active' : 'inactive'}} {{currentBeat === index ? 'highlight' : ''}}"
+      data-index="{{index}}"
+      bindtap="onBeatTap"
+    >
+      <text class="beat-symbol">{{item ? '●' : '○'}}</text>
+    </view>
+  </view>
+
+  <!-- 预设节奏 -->
+  <view class="presets-row" wx:if="{{!playing}}">
+    <view
+      wx:for="{{presets}}"
+      wx:key="name"
+      class="preset-btn"
+      data-pattern="{{item.pattern}}"
+      bindtap="onPresetTap"
+    >
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- BPM 控制 -->
+  <view class="bpm-section">
+    <text class="bpm-label">BPM</text>
+    <view class="bpm-control">
+      <view class="bpm-btn" bindtap="onBPMDecrease">◀</view>
+      <text class="bpm-value">{{displayBPM}}</text>
+      <view class="bpm-btn" bindtap="onBPMIncrease">▶</view>
+    </view>
+    <view class="bpm-presets">
+      <view
+        wx:for="{{bpmPresets}}"
+        wx:key="*this"
+        class="bpm-preset-btn {{displayBPM === item ? 'bpm-active' : ''}}"
+        data-bpm="{{item}}"
+        bindtap="onBPMPreset"
+      >
+        <text>{{item}}</text>
+      </view>
+    </view>
+  </view>
+</view>

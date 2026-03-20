@@ -1,0 +1,46 @@
+.page-container {
+  padding: 20rpx 32rpx 60rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.drill-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36rpx 32rpx;
+  margin-bottom: 16rpx;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.08);
+}
+
+.drill-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.drill-name {
+  font-size: 32rpx;
+  color: #ffffff;
+  font-weight: 500;
+  margin-right: 16rpx;
+}
+
+.rhythm-tag {
+  font-size: 22rpx;
+  color: #f8961e;
+  background: rgba(248, 150, 30, 0.15);
+  padding: 4rpx 16rpx;
+  border-radius: 12rpx;
+}
+
+.drill-arrow {
+  font-size: 40rpx;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.item-hover {
+  background: rgba(255, 255, 255, 0.12);
+}

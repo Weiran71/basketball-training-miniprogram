@@ -1,0 +1,24 @@
+<view class="page-container">
+  <view class="header">
+    <text class="header-title">运球训练</text>
+    <text class="header-subtitle">选择训练分类，开始练习</text>
+  </view>
+
+  <view class="category-list">
+    <view
+      wx:for="{{categories}}"
+      wx:key="id"
+      class="category-card category-{{index}}"
+      data-id="{{item.id}}"
+      bindtap="onCategoryTap"
+      hover-class="card-hover"
+    >
+      <view class="card-content">
+        <text class="card-name">{{item.name}}</text>
+        <text class="card-desc">{{item.description}}</text>
+        <text class="card-count">{{item.count}} 个动作</text>
+      </view>
+      <view class="card-arrow">›</view>
+    </view>
+  </view>
+</view>

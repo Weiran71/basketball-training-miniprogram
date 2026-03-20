@@ -1,0 +1,16 @@
+<view class="page-container">
+  <view
+    wx:for="{{drills}}"
+    wx:key="id"
+    class="drill-item"
+    data-id="{{item.id}}"
+    bindtap="onDrillTap"
+    hover-class="item-hover"
+  >
+    <view class="drill-info">
+      <text class="drill-name">{{item.name}}</text>
+      <text wx:if="{{item.rhythmTag}}" class="rhythm-tag">{{item.rhythmTag}}</text>
+    </view>
+    <text class="drill-arrow">›</text>
+  </view>
+</view>

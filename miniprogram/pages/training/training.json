@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "metronome": "/components/metronome/metronome",
+    "timer": "/components/timer/timer"
+  },
+  "navigationBarTitleText": "训练"
+}

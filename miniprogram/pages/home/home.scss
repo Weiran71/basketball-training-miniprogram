@@ -1,0 +1,76 @@
+.page-container {
+  padding: 0 32rpx 60rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 40rpx 0 48rpx;
+}
+
+.header-title {
+  display: block;
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.header-subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #888;
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.category-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48rpx 40rpx;
+  border-radius: 24rpx;
+  margin-bottom: 28rpx;
+}
+
+.category-0 { background: linear-gradient(135deg, #e85d04 0%, #dc2f02 100%); }
+.category-1 { background: linear-gradient(135deg, #0077b6 0%, #023e8a 100%); }
+.category-2 { background: linear-gradient(135deg, #7b2cbf 0%, #5a189a 100%); }
+.category-3 { background: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%); }
+
+.card-content { flex: 1; }
+
+.card-name {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12rpx;
+}
+
+.card-desc {
+  display: block;
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 20rpx;
+}
+
+.card-count {
+  display: inline-block;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6rpx 20rpx;
+  border-radius: 20rpx;
+}
+
+.card-arrow {
+  font-size: 48rpx;
+  color: rgba(255, 255, 255, 0.6);
+  margin-left: 20rpx;
+}
+
+.card-hover { opacity: 0.85; }

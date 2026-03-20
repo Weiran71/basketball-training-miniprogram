@@ -1,0 +1,172 @@
+.metronome {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.08);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  color: #888;
+  font-weight: 500;
+}
+
+.beat-controls {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.beat-btn {
+  width: 48rpx;
+  height: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12rpx;
+  color: #fff;
+  font-size: 32rpx;
+}
+
+.beat-count {
+  font-size: 26rpx;
+  color: #aaa;
+  min-width: 32rpx;
+  text-align: center;
+}
+
+/* 格子区域 */
+.beats-row {
+  display: flex;
+  justify-content: center;
+  gap: 16rpx;
+  flex-wrap: wrap;
+  margin-bottom: 28rpx;
+  min-height: 88rpx;
+  align-items: center;
+}
+
+.beat-dot {
+  width: 72rpx;
+  height: 72rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.1s ease;
+}
+
+.beat-dot.active {
+  background: rgba(248, 150, 30, 0.2);
+  border: 2rpx solid #f8961e;
+}
+
+.beat-dot.inactive {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2rpx solid rgba(255, 255, 255, 0.15);
+}
+
+.beat-dot.highlight {
+  background: #f8961e !important;
+  transform: scale(1.25);
+}
+
+.beat-dot.highlight .beat-symbol {
+  color: #1a1a2e !important;
+}
+
+.beat-symbol {
+  font-size: 32rpx;
+}
+
+.beat-dot.active .beat-symbol {
+  color: #f8961e;
+}
+
+.beat-dot.inactive .beat-symbol {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* 预设节奏 */
+.presets-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 28rpx;
+}
+
+.preset-btn {
+  padding: 10rpx 24rpx;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16rpx;
+  font-size: 24rpx;
+  color: #ccc;
+  border: 1rpx solid rgba(255, 255, 255, 0.1);
+}
+
+/* BPM 控制 */
+.bpm-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.bpm-label {
+  font-size: 24rpx;
+  color: #888;
+}
+
+.bpm-control {
+  display: flex;
+  align-items: center;
+  gap: 32rpx;
+}
+
+.bpm-btn {
+  width: 64rpx;
+  height: 64rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16rpx;
+  color: #fff;
+  font-size: 28rpx;
+}
+
+.bpm-value {
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #ffffff;
+  min-width: 120rpx;
+  text-align: center;
+}
+
+.bpm-presets {
+  display: flex;
+  gap: 16rpx;
+}
+
+.bpm-preset-btn {
+  padding: 10rpx 28rpx;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 14rpx;
+  font-size: 26rpx;
+  color: #aaa;
+  border: 1rpx solid rgba(255, 255, 255, 0.1);
+}
+
+.bpm-preset-btn.bpm-active {
+  background: rgba(248, 150, 30, 0.15);
+  color: #f8961e;
+  border-color: rgba(248, 150, 30, 0.3);
+}

@@ -1,0 +1,55 @@
+<view class="training-container">
+
+  <!-- 动作信息 -->
+  <view class="drill-info">
+    <text class="drill-title">{{drillName}}</text>
+    <view class="tips-list">
+      <view wx:for="{{tips}}" wx:key="index" class="tip-item">
+        <text class="tip-dot">·</text>
+        <text class="tip-text">{{item}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 节拍器 -->
+  <metronome
+    rhythm="{{rhythm}}"
+    bpm="{{bpm}}"
+    presets="{{presets}}"
+    playing="{{isPlaying}}"
+    bind:rhythmchange="onRhythmChange"
+    bind:bpmchange="onBPMChange"
+  />
+
+  <!-- 计时器 -->
+  <timer
+    class="timer-comp"
+    running="{{isPlaying}}"
+    bind:finished="onTimerFinished"
+  />
+
+  <!-- 控制按钮 -->
+  <view class="controls">
+    <view wx:if="{{status === 'idle'}}" class="btn-group">
+      <view class="main-btn start-btn" bindtap="onStart" hover-class="btn-hover">
+        <text class="btn-text">▶ 开始训练</text>
+      </view>
+    </view>
+
+    <view wx:elif="{{status === 'playing'}}" class="btn-group">
+      <view class="main-btn pause-btn" bindtap="onPause" hover-class="btn-hover">
+        <text class="btn-text">⏸ 暂停</text>
+      </view>
+    </view>
+
+    <view wx:elif="{{status === 'paused'}}" class="btn-group-row">
+      <view class="half-btn resume-btn" bindtap="onResume" hover-class="btn-hover">
+        <text class="btn-text">▶ 继续</text>
+      </view>
+      <view class="half-btn stop-btn" bindtap="onStop" hover-class="btn-hover">
+        <text class="btn-text">■ 结束</text>
+      </view>
+    </view>
+  </view>
+
+</view>
